@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy Courses | CodeMaster</title>
+  <link rel="stylesheet" href="css.css" />
+  <script defer src="cart.js"></script>
+</head>
+<body>
+  <div class="notes-wrapper">
+    <h1 class="title">Available Courses</h1>
+
+    <div class="course-list">
+      <div class="course-card">
+        <h3>Java Masterclass ☕</h3>
+        <p>₹499 | Learn Java from basics to OOPs</p>
+        <button onclick="addToCart('Java Masterclass', 499)">Add to Cart</button>
+      </div>
+
+      <div class="course-card">
+        <h3>HTML Hero 🧱</h3>
+        <p>₹299 | Master HTML for web development</p>
+        <button onclick="addToCart('HTML Hero', 299)">Add to Cart</button>
+      </div>
+
+      <div class="course-card">
+        <h3>Python Pro 🐍</h3>
+        <p>₹399 | Python made simple and fun</p>
+        <button onclick="addToCart('Python Pro', 399)">Add to Cart</button>
+      </div>
+
+      <div class="course-card">
+        <h3>JavaScript Legend ⚡</h3>
+        <p>₹599 | Dominate the browser world</p>
+        <button onclick="addToCart('JavaScript Legend', 599)">Add to Cart</button>
+      </div>
+    </div>
+
+    <a href="cart.html" class="back-link">🛒 Go to Cart</a>
+    <a href="index.html">← Return to Homepage</a>
+  </div>
+</body>
+</html>

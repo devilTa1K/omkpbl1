@@ -1,0 +1,69 @@
+body {
+  background: #0f0f1a;
+  font-family: 'Segoe UI', sans-serif;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 20px;
+}
+
+.notes-wrapper {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  background-color: #1e1e2f;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.08);
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #00f7ff;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+}
+
+.note-section {
+  margin-bottom: 35px;
+  padding: 20px;
+  background-color: #2a2a3d;
+  border-radius: 12px;
+  box-shadow: inset 0 0 10px rgba(0,255,255,0.05);
+}
+
+.note-section h2 {
+  color: #08f7fe;
+  margin-bottom: 10px;
+}
+
+.note-section ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+pre {
+  background-color: #0c0c1b;
+  padding: 12px;
+  border-radius: 10px;
+  color: #00ff9c;
+  overflow-x: auto;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  color: #00f7ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #00ffa5;
+}

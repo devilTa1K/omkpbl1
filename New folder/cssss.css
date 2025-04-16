@@ -1,0 +1,68 @@
+/* Header styling */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-bottom: 2px solid #ccc;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.theme-selector {
+  display: flex;
+  align-items: center;
+}
+
+.theme-selector select {
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-left: 10px;
+}
+
+.theme-selector label {
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+/* Default Light Theme (already defined in CSS) */
+:root {
+  --primary-color: #3498db;
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --button-color: #2980b9;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+button {
+  background-color: var(--button-color);
+  color: white;
+}
+
+h1, h2, h3, p {
+  color: var(--text-color);
+}
+
+a {
+  color: var(--primary-color);
+}

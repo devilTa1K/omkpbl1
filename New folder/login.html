@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | CodeMaster</title>
+  <link rel="stylesheet" href="csss.css" />
+</head>
+<body>
+  <div class="form-container">
+    <form class="form-box" action="#" method="POST">
+      <h2>Welcome Back 👋</h2>
+      <p>Login to continue your coding journey</p>
+      <input type="text" placeholder="Username or Email" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+      <p class="register-link">Don't have an account? <a href="register.html">Register Now</a></p>
+      <p class="home-link">
+        <a href="index.html">← Return to Homepage</a>
+        <form class="form-box" action="login.php" method="POST">
+          <input type="text" name="username" placeholder="Username or Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+        
+      </p>
+      
+    </form>
+  </div>
+</body>
+</html>

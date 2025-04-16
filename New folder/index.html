@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeMaster | Learn Coding</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Code<span>Master</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="question.html">Questions</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="course.html">Courses</a></li>
+        <li><a href="cart.html">Courses</a></li>
+        <a href="mycourses.html">My Courses</a>
+        <form class="form-box" action="login.php" method="POST">
+          <form class="form-box" action="register.php" method="POST">
+            <form action="contact.php" method="POST">
+
+      </ul>
+      <div class="theme-selector">
+        <label for="theme-select">Choose a Theme:</label>
+        <select id="theme-select" onchange="changeTheme(this.value)">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="blue">Blue</option>
+          <option value="green">Green</option>
+        </select>
+      </div>
+    </header>
+   <!-- Your custom JS for certificate generation -->
+      <script defer src="certificate.js"></script>
+    </head>
+    </nav>
+    <div class="hero">
+      <h1>Master Coding with <span>Notes & Questions</span></h1>
+      <p>Learn programming the smart way. All notes and questions in one place.</p>
+      <a href="register.html" class="btn">Start Learning</a>
+      <script>
+        function changeTheme(theme) {
+          document.body.classList.remove('light-theme', 'dark-theme', 'blue-theme', 'green-theme');
+          document.body.classList.add(`${theme}-theme`);
+          localStorage.setItem('theme', theme);
+        }
+      
+        // Load the saved theme on page load
+        window.onload = () => {
+          const savedTheme = localStorage.getItem('theme') || 'light';
+          document.body.classList.add(`${savedTheme}-theme`);
+          document.getElementById('theme-select').value = savedTheme;
+        };
+      </script>
+    </div>
+  </header>
+</body>
+</html>
